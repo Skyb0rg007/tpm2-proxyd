@@ -601,9 +601,9 @@ dependencies = [
 
 [[package]]
 name = "tpm2-protocol"
-version = "1.2.5"
+version = "1.2.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3e2ae13a8d68194ea41090da811730b59f368871785a006f737c5bb6cce6bf5e"
+checksum = "b4b4c179628561f7396e86353d4e58c63c3a34919cb5e8d7c5d674318a346675"
 
 [[package]]
 name = "tpm2-proxyd"
