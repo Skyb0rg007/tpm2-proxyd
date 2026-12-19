@@ -574,23 +574,24 @@ dependencies = [
 
 [[package]]
 name = "tpm2-crypto"
-version = "1.2.5"
+version = "1.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a87d927ecd4c6d3186e1241c05b3ca84539374cc88b352d92300107ce184e024"
+checksum = "ba9ef7a8420a1cb803d1a85f567b3eca0aef0878e17388f8c59c0c73eb2d4ae9"
 dependencies = [
  "openssl",
  "strum",
+ "thiserror",
  "tpm2-protocol",
+ "zeroize",
 ]
 
 [[package]]
 name = "tpm2-device"
-version = "1.2.5"
+version = "1.2.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9f35bf6b25a2e708a99a936fc96558b443df5c59e7db180b23cc38be07f1dd7e"
+checksum = "aa8f9a0d1e5d299b7af299c7b9618138a2b136482a6650c70fb73387c81e2f75"
 dependencies = [
  "hex",
- "log",
  "nix",
  "openssl",
  "strum",
@@ -601,9 +602,9 @@ dependencies = [
 
 [[package]]
 name = "tpm2-protocol"
-version = "1.2.5"
+version = "1.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3e2ae13a8d68194ea41090da811730b59f368871785a006f737c5bb6cce6bf5e"
+checksum = "bc1efcdc12fc1a0034104eddb32862ba48f497677c89c5a59f9c4ee066ee744e"
 
 [[package]]
 name = "tpm2-proxyd"
@@ -733,6 +734,12 @@ checksum = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
 dependencies = [
  "windows-link",
 ]
+
+[[package]]
+name = "zeroize"
+version = "1.9.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "85ccff8a4805aba1eaa4cd4afcd49f7557dd2cf5fd79ffc37f8959466effc5aa"
 
 [[package]]
 name = "zmij"
