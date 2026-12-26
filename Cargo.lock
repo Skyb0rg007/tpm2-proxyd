@@ -254,9 +254,9 @@ dependencies = [
 
 [[package]]
 name = "nix"
-version = "0.31.4"
+version = "0.32.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2bc81ce8148d3b4f3274da811f11cdd824ae661ee4ef732cdb229825cf5be7f7"
+checksum = "77730ed34f01f4990cb2ea67fec715ecebc6fab9a6396cf83c5529b13f581bdc"
 dependencies = [
  "bitflags",
  "cfg-if",
@@ -587,17 +587,19 @@ dependencies = [
 
 [[package]]
 name = "tpm2-device"
-version = "1.2.7"
+version = "1.7.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aa8f9a0d1e5d299b7af299c7b9618138a2b136482a6650c70fb73387c81e2f75"
+checksum = "9bb0e9db9ec60b9affe543f7337ba0c25469aa739cc77e1b59e9ffec72a3b7ec"
 dependencies = [
  "hex",
+ "log",
  "nix",
  "openssl",
- "strum",
+ "thiserror",
  "tpm2-crypto",
  "tpm2-protocol",
- "tracing",
+ "windows-sys",
+ "zeroize",
 ]
 
 [[package]]
